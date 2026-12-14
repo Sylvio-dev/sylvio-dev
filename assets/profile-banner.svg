@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Sylvio Miguel — tecnologia, desenvolvimento e IA</title>
+  <desc id="desc">Banner moderno em tons escuros com detalhes em azul e violeta.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+  <circle cx="1020" cy="45" r="230" fill="url(#glow)"/>
+  <circle cx="1120" cy="245" r="150" fill="none" stroke="#A5B4FC" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="1120" cy="245" r="105" fill="none" stroke="#A5B4FC" stroke-opacity="0.14" stroke-width="1.5"/>
+  <path d="M0 205 C180 160 240 260 420 205 S700 150 850 205" fill="none" stroke="#93C5FD" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M760 0 L1200 0 L1200 250 L1010 250 Z" fill="#818CF8" opacity="0.06"/>
+  <g fill="#E5E7EB" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="72" y="92" font-size="18" letter-spacing="4" fill="#BFDBFE">PORTFÓLIO • APRENDIZADO CONTÍNUO</text>
+    <text x="68" y="158" font-size="54" font-weight="700" letter-spacing="-1.5">SYLVIO MIGUEL</text>
+    <rect x="72" y="181" width="110" height="5" rx="3" fill="url(#accent)"/>
+    <text x="72" y="220" font-size="20" fill="#CBD5E1" letter-spacing="1.4">TI  /  DESENVOLVIMENTO  /  IA APLICADA</text>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.7">
+    <path d="M930 75 h45 l18 18 h44"/>
+    <path d="M970 145 h35 l18 -18 h70"/>
+    <circle cx="930" cy="75" r="5" fill="#60A5FA" stroke="none"/>
+    <circle cx="1037" cy="93" r="5" fill="#C084FC" stroke="none"/>
+    <circle cx="1093" cy="127" r="5" fill="#60A5FA" stroke="none"/>
+  </g>
+</svg>
